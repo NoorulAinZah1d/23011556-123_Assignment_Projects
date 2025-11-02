@@ -1,0 +1,103 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "23011556-123_Assignment_Projects", "23011556-123_Assignment_Projects\23011556-123_Assignment_Projects.csproj", "{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}"
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "Student Management system (Crud)", "..\Student Management system (Crud)\Student Management system (Crud)\bin\Debug\net8.0-windows\Student Management system (Crud).exe", "{FB8CB0BF-247E-FCCA-9B90-5C317B4C8F12}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\nooru\source\repos\Student Management system (Crud)\Student Management system (Crud)\bin\Debug\net8.0-windows\Student Management system (Crud).exe
+		RemoteMachine = DESKTOP-DO0ISM2
+		StartingDirectory = C:\Users\nooru\source\repos\Student Management system (Crud)\Student Management system (Crud)\bin\Debug\net8.0-windows
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "Quiz Application", "..\Quiz Application\Quiz Application\bin\Debug\net8.0-windows\Quiz Application.exe", "{EFD3A7EF-8A8D-0251-BBB2-8C53CC56A85C}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\nooru\source\repos\Quiz Application\Quiz Application\bin\Debug\net8.0-windows\Quiz Application.exe
+		RemoteMachine = DESKTOP-DO0ISM2
+		StartingDirectory = C:\Users\nooru\source\repos\Quiz Application\Quiz Application\bin\Debug\net8.0-windows
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "simple calculater assignment", "simple calculater assignment\bin\Debug\net8.0-windows\simple calculater assignment.exe", "{CF93627A-7620-97E6-0FFA-BB20CE72BB4D}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\nooru\source\repos\23011556-123_Assignment_Projects\simple calculater assignment\bin\Debug\net8.0-windows\simple calculater assignment.exe
+		RemoteMachine = DESKTOP-DO0ISM2
+		StartingDirectory = C:\Users\nooru\source\repos\23011556-123_Assignment_Projects\simple calculater assignment\bin\Debug\net8.0-windows
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Project("{911E67C6-3D85-4FCE-B560-20A9C3E3FF48}") = "loginpage&homepage", "loginpage&homepage\bin\Debug\net8.0-windows\loginpage&homepage.exe", "{901EE9B4-C5C1-A468-127E-BE6C5E3B21CF}"
+	ProjectSection(DebuggerProjectSystem) = preProject
+		PortSupplier = 00000000-0000-0000-0000-000000000000
+		Executable = C:\Users\nooru\source\repos\23011556-123_Assignment_Projects\loginpage&homepage\bin\Debug\net8.0-windows\loginpage&homepage.exe
+		RemoteMachine = DESKTOP-DO0ISM2
+		StartingDirectory = C:\Users\nooru\source\repos\23011556-123_Assignment_Projects\loginpage&homepage\bin\Debug\net8.0-windows
+		Environment = Default
+		LaunchingEngine = 00000000-0000-0000-0000-000000000000
+		UseLegacyDebugEngines = No
+		LaunchSQLEngine = No
+		AttachLaunchAction = No
+		IORedirection = Auto
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Debug|x64.Build.0 = Debug|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Release|x64.ActiveCfg = Release|Any CPU
+		{B2E8186C-9782-4F3B-9B45-4DC37F956DD8}.Release|x64.Build.0 = Release|Any CPU
+		{FB8CB0BF-247E-FCCA-9B90-5C317B4C8F12}.Debug|Any CPU.ActiveCfg = Release|x64
+		{FB8CB0BF-247E-FCCA-9B90-5C317B4C8F12}.Debug|x64.ActiveCfg = Release|x64
+		{FB8CB0BF-247E-FCCA-9B90-5C317B4C8F12}.Release|Any CPU.ActiveCfg = Release|x64
+		{FB8CB0BF-247E-FCCA-9B90-5C317B4C8F12}.Release|x64.ActiveCfg = Release|x64
+		{EFD3A7EF-8A8D-0251-BBB2-8C53CC56A85C}.Debug|Any CPU.ActiveCfg = Release|x64
+		{EFD3A7EF-8A8D-0251-BBB2-8C53CC56A85C}.Debug|x64.ActiveCfg = Release|x64
+		{EFD3A7EF-8A8D-0251-BBB2-8C53CC56A85C}.Release|Any CPU.ActiveCfg = Release|x64
+		{EFD3A7EF-8A8D-0251-BBB2-8C53CC56A85C}.Release|x64.ActiveCfg = Release|x64
+		{CF93627A-7620-97E6-0FFA-BB20CE72BB4D}.Debug|Any CPU.ActiveCfg = Release|x64
+		{CF93627A-7620-97E6-0FFA-BB20CE72BB4D}.Debug|x64.ActiveCfg = Release|x64
+		{CF93627A-7620-97E6-0FFA-BB20CE72BB4D}.Release|Any CPU.ActiveCfg = Release|x64
+		{CF93627A-7620-97E6-0FFA-BB20CE72BB4D}.Release|x64.ActiveCfg = Release|x64
+		{901EE9B4-C5C1-A468-127E-BE6C5E3B21CF}.Debug|Any CPU.ActiveCfg = Release|x64
+		{901EE9B4-C5C1-A468-127E-BE6C5E3B21CF}.Debug|x64.ActiveCfg = Release|x64
+		{901EE9B4-C5C1-A468-127E-BE6C5E3B21CF}.Release|Any CPU.ActiveCfg = Release|x64
+		{901EE9B4-C5C1-A468-127E-BE6C5E3B21CF}.Release|x64.ActiveCfg = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5E12CD6F-DD2A-4F20-9173-AE4650808A5E}
+	EndGlobalSection
+EndGlobal
